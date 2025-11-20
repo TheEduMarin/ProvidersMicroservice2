@@ -1,0 +1,11 @@
+
+@model FarmaArquiSoft.Web.DTOs.ProviderDTO
+<h2>Editar Proveedor</h2>
+<form method="post">
+ <input type="hidden" name="Id" value="@Model.Id"/>
+ <input class="form-control" name="FirstName" value="@Model.FirstName"/>
+ <input class="form-control" name="LastName" value="@Model.LastName"/>
+ <input class="form-control" name="Email" value="@Model.Email"/>
+ <input class="form-control" name="Phone" value="@Model.Phone"/>
+ <button class="btn btn-success mt-3" type="submit">Guardar</button>
+</form>

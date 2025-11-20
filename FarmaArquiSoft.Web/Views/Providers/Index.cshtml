@@ -1,0 +1,18 @@
+
+@model IEnumerable<FarmaArquiSoft.Web.DTOs.ProviderDTO>
+<h2>Proveedores</h2>
+<a class="btn btn-primary" href="/Providers/Create">Crear</a>
+<table class="table table-bordered mt-3">
+<tr><th>ID</th><th>Nombre</th><th>Email</th><th>Phone</th><th></th></tr>
+@foreach(var p in Model){
+<tr>
+<td>@p.Id</td>
+<td>@p.FirstName @p.LastName</td>
+<td>@p.Email</td>
+<td>@p.Phone</td>
+<td>
+ <a class="btn btn-warning" href="/Providers/Edit/@p.Id">Editar</a>
+ <a class="btn btn-danger" href="/Providers/Delete/@p.Id">Eliminar</a>
+</td>
+</tr>}
+</table>
